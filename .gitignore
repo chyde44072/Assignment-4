@@ -1,0 +1,58 @@
+# .gitignore for Assignment 4 - ILP Exploration
+
+# gem5 simulation outputs
+results/
+m5out/
+*.txt
+*.png
+*.pdf
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Compiled programs
+*.o
+*.out
+*.exe
+workloads/test_program_x86*
+workloads/*.out
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Temporary files
+tmp/
+temp/
+*.log
+
+# Keep these important files
+!README.md
+!Part1_Literature_Review.md
+!Part2_Technical_Report.md
+!gem5_configs/*.py
+!scripts/*.py
+!workloads/*.c
+!workloads/*.py
+!*.sh
+
+# Keep sample results for submission (uncomment if needed)
+# !results/visualizations/*.png
+# !results/summary_report.txt
